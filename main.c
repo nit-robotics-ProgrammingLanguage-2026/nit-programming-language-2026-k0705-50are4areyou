@@ -25,5 +25,6 @@ int main (void){
     }
     answer = gcd(9966990, n);
     printf("%d", answer);
+    
     return 0;
 }
