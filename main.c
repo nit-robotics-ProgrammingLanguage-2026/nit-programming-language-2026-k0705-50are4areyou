@@ -1,30 +1,31 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 
 int gcd(int m, int x){
-    int remainder;
-    int a = m; 
+    int r;
+    int a = m;
     int b = x;
 
     for (; b != 0;){
-        remainder = a % b;
+        r = a % b;
         a = b;
-        b = remainder;
+        b = r;
     }
-    return abs (a);
+    return abs(a);
 }
 
-int main (void){
+int main(void){
     int n;
     int answer;
+    int m = 9966990;
     scanf("%d", &n);
 
-    if (n > 9966990){
+    if (n > m){
         printf("NG");
         return 0;
     }
-    answer = gcd(9966990, n);
+    answer = gcd(m, n);
     printf("%d", answer);
-    
     return 0;
 }
