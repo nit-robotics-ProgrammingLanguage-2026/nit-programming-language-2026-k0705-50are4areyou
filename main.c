@@ -27,5 +27,6 @@ int main(void){
     }
     answer = gcd(m, n);
     printf("%d", answer);
+    
     return 0;
 }
